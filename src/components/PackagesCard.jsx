@@ -10,7 +10,7 @@ const PackagesCard = ({id, title ,image, duration, price, description, descripti
             <h3 className="text-xl font-bold">
                 {title}
             </h3>
-            <p  className="text-sm md:text-md text-gray-500">{description}</p>
+            <p  className="text-sm md:text-md text-gray-500 min-h-[50px]">{description}</p>
 
             <div className="flex  justify-between py-4">
                 <div className="flex gap-2 items-center">
