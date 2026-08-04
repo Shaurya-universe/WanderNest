@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 
 const PackagesCard = ({id, title ,image, duration, price, description, description2}) => {
   return (
-    <div className=" flex-shrink-0 w-[285px] sm:w-[320px] lg:w-[380px] snap-center border border-slate-300 dark:border-blue-900 rounded-2xl shadow-lg hover:scale-[1.02] transition-all duration-300 bg-slate-50">
+    <div className=" flex-shrink-0  w-full max-w-[340px] sm:max-w-[360px] lg:max-w-[380px] snap-center border border-slate-300 dark:border-blue-900 rounded-xl shadow-lg hover:scale-[1.02] transition-all duration-300 bg-slate-50">
         <img src= {image} alt="" className="h-54 w-full object-cover"/>
         <div className="p-5  bg-slate-50 dark:bg-[#081326]  dark:text-white ">
             <h3 className="text-xl font-bold">
